@@ -1,7 +1,22 @@
-Отличия между ветками master и demo:
+2.Отличия между ветками master и demo:
 -из файлов отличается только human.txt,ридми одинаковые
 -в human.txt и в master добавлены символы 0 в центр и измененена нижняя часть.в demo этого нет
 -в истории master есть слияние вето hat и boots_buttons, но их также нет в demo
+4.В удаленном репозитории видно 14 коммитов на момент проверки:
+1) Merge branch 'boots_buttons' into master
+2) Add hometask.txt with master vs demo comparison
+3) Merge boots_buttons into master
+4) Merge pull request #1 from august-eva/master
+5) Add homework answer
+6) Merge remote-tracking branch 'origin/hat'
+7) Merge branch 'buttons' into boots_buttons
+8) Merge branch 'boots' into boots_buttons
+9) fix readme
+10) dots
+11) README added
+12) boots
+13) heat added
+14) init
 diff --git a/human.txt b/human.txt
 index 8ac7287..4622f57 100644
 --- a/human.txt
